@@ -4,6 +4,7 @@
 
 from Application_Window import AppWindow
 
+
 if __name__ == "__main__":
     app = AppWindow()
     app.mainloop()
